@@ -1,0 +1,38 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- SQLite databases ---
+*.sqlite
+*.sqlite3
+*.db
+
+# --- pytest ---
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- IDE / editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Logs ---
+*.log
+
+# --- Environment variables ---
+.env
+
+# --- Temporary / test artifacts ---
+tmp/
